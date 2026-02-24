@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="LA VISTA CAFE — A cozy neighborhood café in Vesu, Surat serving artisan coffee, fresh snacks, and delicious desserts. Where every sip feels like home.">
+    <title>LA VISTA CAFE — Where Every Sip Feels Like Home</title>
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lavistacafe.in/">
+    <meta property="og:title" content="LA VISTA CAFE — Periodic Artisan Coffee & Gourmet Snacks">
+    <meta property="og:description"
+        content="Surat's coziest neighborhood escape. Serving premium artisan coffee, fresh snacks, and daily happiness since 2024.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=80">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://lavistacafe.in/">
+    <meta property="twitter:title" content="LA VISTA CAFE — Periodic Artisan Coffee & Gourmet Snacks">
+    <meta property="twitter:description"
+        content="Surat's coziest neighborhood escape. Serving premium artisan coffee, fresh snacks, and daily happiness since 2024.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=80">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i data-lucide="coffee"></i></div>
+                <div class="logo-text">LA VISTA <span>CAFE</span></div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="/" class="active">Home</a>
+                <a href="/menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#footer">Visit Us</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <i data-lucide="sun" class="theme-icon-light"></i>
+                    <i data-lucide="moon" class="theme-icon-dark" style="display:none;"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="nav-overlay" id="navOverlay"></div>
+    <nav class="mobile-nav" id="mobileNav">
+        <a href="/">Home</a>
+        <a href="/menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#footer">Visit Us</a>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1920&q=80"
+                alt="LA VISTA CAFE interior">
+        </div>
+        <div class="hero-gradient"></div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i data-lucide="award"
+                        style="width:14px;height:14px;margin-right:8px;color:var(--color-terracotta);"></i> Surat's
+                    Coziest Café
+                </div>
+                <h1 class="hero-title">
+                    Where Every<br><span>Sip Feels</span><br>Like Home
+                </h1>
+                <p class="hero-description">
+                    Experience the art of artisanal coffee and gourmet snacks in a space
+                    designed for your comfort and joy.
+                </p>
+                <div class="hero-buttons">
+                    <a href="/menu" class="btn btn-primary">
+                        <i data-lucide="coffee" style="width:18px;height:18px;"></i>
+                        Explore Menu
+                    </a>
+                    <a href="#footer" class="btn btn-outline">
+                        <i data-lucide="map-pin" style="width:18px;height:18px;"></i>
+                        Find Us
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-value">50+</div>
+                        <div class="hero-stat-label">Delicacies</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-value">5K+</div>
+                        <div class="hero-stat-label">Guests</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-value">4.8</div>
+                        <div class="hero-stat-label">Rating</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-shape hero-shape-1"></div>
+                <div class="hero-shape hero-shape-2"></div>
+
+                <div class="hero-main-card">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=80"
+                        alt="Cozy cafe interior">
+                </div>
+
+                <div class="hero-card hero-card-1">
+                    <div class="hero-card-icon"><i data-lucide="heart"></i></div>
+                    <div class="hero-float-text">Made with Love</div>
+                </div>
+
+                <div class="hero-card hero-card-2">
+                    <div class="hero-card-icon"><i data-lucide="zap"></i></div>
+                    <div class="hero-float-text">Instant Brew</div>
+                </div>
+
+                <div class="hero-card hero-card-3">
+                    <div class="hero-card-icon"><i data-lucide="smile"></i></div>
+                    <div class="hero-float-text">Happy Vibes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+
+
+                <div class="about-content fade-right">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2 class="section-title">More Than Just a Café</h2>
+                    <p class="about-text">
+                        LA VISTA CAFE was born from a simple dream — to create a warm, welcoming space
+                        where friends come together and every cup of coffee tells a story.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="about-feature delay-1">
+                            <div class="about-feature-icon"><i data-lucide="home" style="color:white;"></i></div>
+                            <div>
+                                <h4>Cozy Ambiance</h4>
+                                <p>Warm lights, comfy seating, and a soothing vibe</p>
+                            </div>
+                        </div>
+                        <div class="about-feature delay-2">
+                            <div class="about-feature-icon"><i data-lucide="coffee" style="color:white;"></i></div>
+                            <div>
+                                <h4>Premium Coffee</h4>
+                                <p>Freshly brewed artisan blends daily</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GALLERY SECTION ==================== -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="section-subtitle">Gallery</span>
+                <h2 class="section-title">Moments at LA VISTA</h2>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item fade-up" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=600&q=80"
+                        alt="Café interior">
+                    <div class="gallery-overlay">
+                        <span class="gallery-overlay-text">Our Space</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up delay-1" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Latte art">
+                    <div class="gallery-overlay">
+                        <span class="gallery-overlay-text">Latte Art</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up delay-2" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&q=80"
+                        alt="Coffee beans">
+                    <div class="gallery-overlay">
+                        <span class="gallery-overlay-text">Premium Beans</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up delay-3" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=600&q=80"
+                        alt="Friends having coffee">
+                    <div class="gallery-overlay">
+                        <span class="gallery-overlay-text">Good Times</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up delay-4" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80"
+                        alt="Espresso shot">
+                    <div class="gallery-overlay">
+                        <span class="gallery-overlay-text">The Perfect Brew</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal placeholder (same as before) -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-close" onclick="closeLightbox()">✕</div>
+        <img src="" alt="Gallery enlarged" id="lightboxImage">
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Brand Col -->
+                <div class="footer-brand">
+                    <a href="/" class="logo">
+                        <div class="logo-text">LA VISTA <span>CAFE</span></div>
+                    </a>
+                    <p>Surat's coziest neighborhood escape. Serving premium artisan coffee, fresh snacks, and daily
+                        happiness since 2024.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Info Col -->
+                <div class="footer-visit-info">
+                    <div class="footer-info-item">
+                        <div class="icon-box"><i data-lucide="map-pin"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Vesu Main Road, Surat,<br>Gujarat 395007</p>
+                        </div>
+                    </div>
+                    <div class="footer-info-item">
+                        <div class="icon-box"><i data-lucide="clock"></i></div>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Daily: 8 AM – 10 PM</p>
+                        </div>
+                    </div>
+                    <div class="footer-info-item">
+                        <div class="icon-box"><i data-lucide="phone"></i></div>
+                        <div>
+                            <h4>Contact</h4>
+                            <p>+91 98765 43210<br>hello@lavistacafe.in</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Col -->
+                <div class="footer-map-col">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14894.551694602983!2d72.78440938634598!3d21.147814983057106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04e59411d1563%3A0xfe4558290938b042!2sVesu%2C%20Surat%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1708779000000!5m2!1sen!2sin"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 LA VISTA CAFE. All rights reserved.</p>
+                <p>Crafted with <i data-lucide="heart"
+                        style="width:14px;height:14px;display:inline-block;vertical-align:middle;color:var(--color-terracotta);"></i>
+                    in Surat</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp FAB -->
+    <a href="https://wa.me/919876543210?text=Hi%20LA%20VISTA%20CAFE!%20I'd%20like%20to%20know%20more%20about%20your%20menu%20and%20visit%20hours."
+        class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" id="whatsappFab">
+        <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.7-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.5-2.8-23.2-8.5-44.2-27.1-16.4-14.6-27.4-32.7-30.6-38.1-3.2-5.5-.3-8.5 2.5-11.2 2.5-2.5 5.5-6.5 8.3-9.7 2.8-3.3 3.7-5.6 5.6-9.3 1.8-3.7.9-7-4-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.2 5.8 23.5 9.2 31.5 11.8 13.3 4.2 25.5 3.6 35.1 2.2 10.7-1.5 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
+        </svg>
+        <span class="whatsapp-fab-tooltip">Chat with us!</span>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

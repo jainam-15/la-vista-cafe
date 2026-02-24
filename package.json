@@ -1,0 +1,11 @@
+{
+    "name": "la-vista-cafe",
+    "version": "1.0.0",
+    "description": "LA VISTA CAFE — A cozy neighborhood café in Vesu, Surat.",
+    "scripts": {
+        "start": "serve ."
+    },
+    "devDependencies": {
+        "serve": "^14.2.3"
+    }
+}

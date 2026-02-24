@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore the delicious menu at LA VISTA CAFE — from artisan coffee to savory snacks and homemade desserts.">
+    <title>Menu — LA VISTA CAFE</title>
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lavistacafe.in/menu">
+    <meta property="og:title" content="Our Menu — LA VISTA CAFE">
+    <meta property="og:description"
+        content="Explore the delicious menu at LA VISTA CAFE — from artisan coffee to savory snacks and homemade desserts.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=80">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://lavistacafe.in/menu">
+    <meta property="twitter:title" content="Our Menu — LA VISTA CAFE">
+    <meta property="twitter:description"
+        content="Explore the delicious menu at LA VISTA CAFE — from artisan coffee to savory snacks and homemade desserts.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=80">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i data-lucide="coffee"></i></div>
+                <div class="logo-text">LA VISTA <span>CAFE</span></div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="/">Home</a>
+                <a href="/menu" class="active">Menu</a>
+                <a href="/#about">About</a>
+                <a href="/#gallery">Gallery</a>
+                <a href="#footer">Visit Us</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <i data-lucide="sun" class="theme-icon-light"></i>
+                    <i data-lucide="moon" class="theme-icon-dark" style="display:none;"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="nav-overlay" id="navOverlay"></div>
+    <nav class="mobile-nav" id="mobileNav">
+        <a href="/">Home</a>
+        <a href="/menu">Menu</a>
+        <a href="/#about">About</a>
+        <a href="/#gallery">Gallery</a>
+        <a href="#footer">Visit Us</a>
+    </nav>
+
+    <!-- ==================== MENU HERO ==================== -->
+    <section class="hero" style="min-height: 30vh; height: 30vh; padding: 0; padding-top: 80px;">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1920&q=80" alt="Coffee and treats">
+        </div>
+        <div class="hero-gradient"></div>
+
+        <div class="container"
+            style="position:relative; z-index:10; display:flex; align-items:center; justify-content:center; height:100%; text-align:center;">
+            <div style="max-width: 800px; width: 100%;">
+                <h1 class="hero-title" style="font-size: 3.5rem; margin-bottom: 12px;">Our&nbsp;<span>Menu</span></h1>
+                <p class="hero-description" style="margin-bottom: 0; max-width: 100%;">Freshly brewed, locally sourced,
+                    and made with love.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MENU SECTION ==================== -->
+    <section class="menu" id="menu" style="background: var(--bg-body);">
+        <div class="container">
+            <div class="menu-tabs fade-up">
+                <button class="menu-tab active" data-filter="all">All Items</button>
+                <button class="menu-tab" data-filter="bestseller">Best Sellers</button>
+                <button class="menu-tab" data-filter="coffee">Coffee & Beverages</button>
+                <button class="menu-tab" data-filter="snacks">Snacks & Bites</button>
+                <button class="menu-tab" data-filter="desserts">Desserts</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Best Sellers -->
+                <div class="menu-card fade-up" data-category="coffee bestseller">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=600&q=80"
+                            alt="Signature Cappuccino">
+                        <span class="menu-card-tag">Best Seller</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-name">Signature Cappuccino</h3>
+                        <p class="menu-card-desc">Rich espresso with velvety steamed milk and beautiful latte art.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₹180</span>
+                            <div class="menu-card-rating">
+                                <i data-lucide="star" style="width:14px;height:14px;fill:#F0A500;color:#F0A500;"></i>
+                                4.9
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card fade-up delay-1" data-category="snacks bestseller">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1550507992-eb63ffee0847?w=600&q=80"
+                            alt="Club Sandwich">
+                        <span class="menu-card-tag">Best Seller</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-name">Classic Club Sandwich</h3>
+                        <p class="menu-card-desc">Triple-stacked with fresh veggies, cheese, and tangy sauce.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₹250</span>
+                            <div class="menu-card-rating">
+                                <i data-lucide="star" style="width:14px;height:14px;fill:#F0A500;color:#F0A500;"></i>
+                                4.8
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card fade-up delay-2" data-category="desserts bestseller">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80"
+                            alt="Brownie">
+                        <span class="menu-card-tag">Best Seller</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-name">Warm Chocolate Brownie</h3>
+                        <p class="menu-card-desc">Rich, fudgy brownie served warm with vanilla ice cream.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₹200</span>
+                            <div class="menu-card-rating">
+                                <i data-lucide="star" style="width:14px;height:14px;fill:#F0A500;color:#F0A500;"></i>
+                                4.9
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coffee Items -->
+                <div class="menu-card fade-up" data-category="coffee">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80"
+                            alt="Caramel Latte">
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-name">Caramel Latte</h3>
+                        <p class="menu-card-desc">Smooth espresso blended with caramel syrup and frothy milk.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₹220</span>
+                            <div class="menu-card-rating">
+                                <i data-lucide="star" style="width:14px;height:14px;fill:#F0A500;color:#F0A500;"></i>
+                                4.8
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card fade-up" data-category="coffee">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=600&q=80"
+                            alt="Cold Brew">
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-name">Classic Cold Brew</h3>
+                        <p class="menu-card-desc">Slow-steeped for 16 hours, smooth and refreshingly bold.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₹200</span>
+                            <div class="menu-card-rating">
+                                <i data-lucide="star" style="width:14px;height:14px;fill:#F0A500;color:#F0A500;"></i>
+                                4.7
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Snacks Items -->
+                <div class="menu-card fade-up" data-category="snacks">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80" alt="Pizza">
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-name">Thin Crust Margherita</h3>
+                        <p class="menu-card-desc">Wood-fired style with fresh mozzarella and basil.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₹320</span>
+                            <div class="menu-card-rating">
+                                <i data-lucide="star" style="width:14px;height:14px;fill:#F0A500;color:#F0A500;"></i>
+                                4.9
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts Items -->
+                <div class="menu-card fade-up" data-category="desserts">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80"
+                            alt="Cheesecake">
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-name">New York Cheesecake</h3>
+                        <p class="menu-card-desc">Creamy classic cheesecake with a buttery graham cracker crust.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-card-price">₹260</span>
+                            <div class="menu-card-rating">
+                                <i data-lucide="star" style="width:14px;height:14px;fill:#F0A500;color:#F0A500;"></i>
+                                4.8
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Brand Col -->
+                <div class="footer-brand">
+                    <a href="/" class="logo">
+                        <div class="logo-text">LA VISTA <span>CAFE</span></div>
+                    </a>
+                    <p>Surat's coziest neighborhood escape. Serving premium artisan coffee, fresh snacks, and daily
+                        happiness since 2024.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Info Col -->
+                <div class="footer-visit-info">
+                    <div class="footer-info-item">
+                        <div class="icon-box"><i data-lucide="map-pin"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Vesu Main Road, Surat,<br>Gujarat 395007</p>
+                        </div>
+                    </div>
+                    <div class="footer-info-item">
+                        <div class="icon-box"><i data-lucide="clock"></i></div>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Daily: 8 AM – 10 PM</p>
+                        </div>
+                    </div>
+                    <div class="footer-info-item">
+                        <div class="icon-box"><i data-lucide="phone"></i></div>
+                        <div>
+                            <h4>Contact</h4>
+                            <p>+91 98765 43210<br>hello@lavistacafe.in</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Col -->
+                <div class="footer-map-col">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14894.551694602983!2d72.78440938634598!3d21.147814983057106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04e59411d1563%3A0xfe4558290938b042!2sVesu%2C%20Surat%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1708779000000!5m2!1sen!2sin"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 LA VISTA CAFE. All rights reserved.</p>
+                <p>Crafted with <i data-lucide="heart"
+                        style="width:14px;height:14px;display:inline-block;vertical-align:middle;color:var(--color-terracotta);"></i>
+                    in Surat</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp FAB -->
+    <a href="https://wa.me/919876543210?text=Hi%20LA%20VISTA%20CAFE!%20I'd%20like%20to%20know%20more%20about%20your%20menu%20and%20visit%20hours."
+        class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" id="whatsappFab">
+        <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.7-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.5-2.8-23.2-8.5-44.2-27.1-16.4-14.6-27.4-32.7-30.6-38.1-3.2-5.5-.3-8.5 2.5-11.2 2.5-2.5 5.5-6.5 8.3-9.7 2.8-3.3 3.7-5.6 5.6-9.3 1.8-3.7.9-7-4-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.2 5.8 23.5 9.2 31.5 11.8 13.3 4.2 25.5 3.6 35.1 2.2 10.7-1.5 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
+        </svg>
+        <span class="whatsapp-fab-tooltip">Chat with us!</span>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
